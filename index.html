@@ -55,7 +55,7 @@ button.btn {
   background: transparent;
   outline: none;
   font-size: 28px;
-  color: #111111;
+  color: #ffffff;
   transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55) 0.15s;
 }
 
@@ -123,6 +123,39 @@ button.btn:hover::before {
     transform: translate(0rem, 0);
   }
 }
+#hero img {
+  width: 100%;
+  height: auto;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+  #hero img {
+    width: 100%;
+    height: auto; /* Maintain aspect ratio on smaller screens */
+  }
+}
+
+/* Media query for even smaller screens, like mobile */
+@media (max-width: 480px) {
+  #hero img {
+    width: 100%;
+    height: auto; /* Ensure the image is responsive and doesn't overflow */
+  }
+
+  #hero h2 {
+    font-size: 1.5rem; /* Adjust heading size for mobile */
+  }
+
+  #hero p {
+    font-size: 1rem; /* Adjust text size for mobile */
+  }
+
+  .btn {
+    font-size: 1rem; /* Adjust button size for mobile */
+  }
+}
+
 
   </style>
 
