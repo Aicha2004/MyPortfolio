@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ai">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aicha Barchi — AI Engineering student and Full-Stack Developer building intelligent systems and modern web applications.">
+  <meta name="keywords" content="Aicha Barchi, AI Engineer, Machine Learning, Deep Learning, Full Stack Developer, Python, Laravel, React">
+  <meta name="author" content="Aicha Barchi">
+
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('aicha-theme');
+      if (['ai', 'white', 'pink'].includes(savedTheme)) document.documentElement.dataset.theme = savedTheme;
+    } catch (_) { /* The theme also works when browser storage is unavailable. */ }
+  </script>
+  <title>Aicha Barchi | AI Engineering & Full-Stack Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="page-glow page-glow-1"></div>
+  <div class="page-glow page-glow-2"></div>
+
+  <header class="topbar fixed-top" id="topbar">
+    <div class="container-fluid px-lg-5">
+      <nav class="navbar navbar-expand-lg">
+        <a class="navbar-brand brand" href="#home" aria-label="Aicha Barchi home">
+          <span class="brand-mark">A</span>
+          <span>Aicha<span class="brand-dot">.</span></span>
+        </a>
+
+        <div class="theme-switcher" role="group" aria-label="Color theme">
+          <button type="button" data-theme-choice="ai" aria-pressed="true">AI</button>
+          <button type="button" data-theme-choice="white" aria-pressed="false">White</button>
+          <button type="button" data-theme-choice="pink" aria-pressed="false">Pink</button>
+        </div>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <a class="btn btn-primary-gradient ms-lg-4 mt-3 mt-lg-0" href="mailto:aichabarchi9@gmail.com">
+            Let's Connect <i class="bi bi-arrow-up-right ms-1"></i>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="hero-grid"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center min-vh-100 g-5 pt-5">
+          <div class="col-lg-7" data-aos="fade-right" data-aos-duration="800">
+            <div class="status-pill mb-4">
+              <span class="status-dot"></span>
+              Open to internships & junior opportunities
+            </div>
+
+            <p class="eyebrow mb-2">HELLO, I'M</p>
+            <h1 class="hero-title">Aicha <span>Barchi</span></h1>
+            <h2 class="hero-role">AI Engineering Student <span class="text-gradient">& Full-Stack Developer</span></h2>
+            <p class="hero-copy mt-4">
+              I build intelligent systems and modern web applications by combining
+              <strong>Machine Learning</strong>, <strong>Deep Learning</strong> and
+              <strong>Full-Stack Development</strong>.
+            </p>
+
+            <div class="hero-actions d-flex flex-wrap gap-3 mt-4">
+              <a href="#projects" class="btn btn-primary-gradient btn-lg">
+                View My Projects <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+              <a href="cv/Aicha_Barchi_CV.pdf" class="btn btn-glass btn-lg" download>
+                <i class="bi bi-download me-2"></i> Download CV
+              </a>
+              <a href="https://github.com/Aicha2004" target="_blank" rel="noreferrer" class="btn btn-glass btn-lg icon-btn" aria-label="GitHub">
+                <i class="bi bi-github"></i>
+              </a>
+            </div>
+
+            <div class="hero-meta mt-4 d-flex flex-wrap gap-4">
+              <span><i class="bi bi-geo-alt"></i> Guilin, China / El Jadida, Morocco</span>
+              <span><i class="bi bi-mortarboard"></i> AI Engineering Student</span>
+            </div>
+
+            <div class="tech-strip mt-5">
+              <span>Python</span><span>TensorFlow</span><span>PyTorch</span><span>Scikit-learn</span><span>React</span><span>Laravel</span>
+            </div>
+          </div>
+
+          <div class="col-lg-5" data-aos="zoom-in" data-aos-duration="900" data-aos-delay="120">
+            <div class="hero-visual">
+              <div class="orbit orbit-1"></div>
+              <div class="orbit orbit-2"></div>
+              <div class="profile-card">
+                <div class="profile-image-wrap">
+                  <img src="images/profile.jpg" alt="Aicha Barchi" class="profile-image">
+                </div>
+                <div class="profile-card-footer">
+                  <div>
+                    <small>Current focus</small>
+                    <strong>AI • Computer Vision • Web</strong>
+                  </div>
+                  <div class="profile-code-icon"><i class="bi bi-code-slash"></i></div>
+                </div>
+              </div>
+
+              <div class="floating-card floating-card-a">
+                <i class="bi bi-cpu"></i>
+                <div><small>AI / ML</small><strong>Build · Train · Evaluate</strong></div>
+              </div>
+              <div class="floating-card floating-card-b">
+                <i class="bi bi-braces"></i>
+                <div><small>Full Stack</small><strong>Design · Code · Deploy</strong></div>
+              </div>
+              <div class="code-window" aria-hidden="true">
+                <div class="code-dots"><span></span><span></span><span></span></div>
+                <pre><code><span class="c-purple">def</span> <span class="c-cyan">build_future</span>():
+  skills = [<span class="c-pink">"AI"</span>, <span class="c-pink">"Web"</span>]
+  <span class="c-purple">return</span> <span class="c-green">"impact"</span></code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-block">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7" data-aos="fade-up">
+            <div class="glass-panel h-100 about-panel">
+              <div class="section-label"><i class="bi bi-person"></i> About Me</div>
+              <h2>Engineering intelligent solutions with a strong software foundation.</h2>
+              <p>
+                I'm Aicha Barchi, an Artificial Intelligence Engineering student at Guilin University of Electronic Technology with a background in Full-Stack Development.
+                I enjoy developing machine-learning and deep-learning models, working with data, and turning technical ideas into practical web applications.
+              </p>
+              <p class="mb-0">
+                My goal is to grow as an AI/software engineer and contribute to real-world projects where intelligent models and reliable applications work together.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+            <div class="row g-3 h-100">
+              <div class="col-6">
+                <div class="focus-card h-100">
+                  <i class="bi bi-robot"></i>
+                  <h3>AI & Deep Learning</h3>
+                  <p>Model development, computer vision and predictive systems.</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="focus-card h-100">
+                  <i class="bi bi-window-stack"></i>
+                  <h3>Full-Stack</h3>
+                  <p>Responsive interfaces and database-backed web applications.</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="focus-card h-100">
+                  <i class="bi bi-database"></i>
+                  <h3>Data</h3>
+                  <p>Preprocessing, analysis and ML-ready data pipelines.</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="focus-card h-100">
+                  <i class="bi bi-lightbulb"></i>
+                  <h3>Problem Solving</h3>
+                  <p>Turning ideas into useful, testable and polished products.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-block section-muted">
+      <div class="container">
+        <div class="section-heading d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3" data-aos="fade-up">
+          <div>
+            <div class="section-kicker">SELECTED WORK</div>
+            <h2>Featured Projects</h2>
+            <p>Projects that show both my AI interests and my full-stack development background.</p>
+          </div>
+          <div class="project-filters" role="group" aria-label="Project filters">
+            <button class="project-filter active" data-filter="all">All</button>
+            <button class="project-filter" data-filter="ai">AI / ML</button>
+            <button class="project-filter" data-filter="web">Web</button>
+          </div>
+        </div>
+
+        <div class="row g-4 mt-2 project-grid">
+          <div class="col-lg-4 project-item" data-category="ai" data-aos="fade-up">
+            <article class="project-card h-100">
+              <div class="project-media restoration-media">
+                <span class="restoration-symbol" aria-hidden="true">◈</span>
+                <span class="restoration-caption">RESTORE · RECOGNIZE</span>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>AI / COMPUTER VISION</span></div>
+                <h3>Corruption-Aware Facial Image Restoration for Robust Downstream Classification</h3>
+                <p>Exploring corruption-aware facial image restoration for robust downstream classification.</p>
+                <div class="tags"><span>Image Restoration</span><span>Computer Vision</span><span>Classification</span></div>
+                <a class="btn btn-primary-gradient mt-3" href="https://www.overleaf.com/project/69be512e7b35c09ee8599fb0" target="_blank" rel="noopener noreferrer">View on Overleaf <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 project-item" data-category="ai" data-aos="fade-up">
+            <article class="project-card h-100">
+              <div class="project-media ai-project-media">
+                <div class="scan-grid"></div>
+                <div class="lesion lesion-1"></div>
+                <div class="lesion lesion-2"></div>
+                <div class="ai-badge"><i class="bi bi-eye"></i> Computer Vision</div>
+                <div class="confidence-card">
+                  <small>Prediction</small>
+                  <strong>ML / DL Classification</strong>
+                  <div class="mini-progress"><span></span></div>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>AI / DEEP LEARNING</span><span>2025–2026</span></div>
+                <h3>Skin Lesion Classification</h3>
+                <p>Development of ML/DL models for clinical image analysis and skin-lesion classification in Python.</p>
+                <div class="tags"><span>Python</span><span>Deep Learning</span><span>Machine Learning</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 project-item" data-category="web" data-aos="fade-up" data-aos-delay="100">
+            <article class="project-card h-100">
+              <div class="project-media">
+                <img src="images/beauty.jpg" alt="Beauty Web project screenshot" loading="lazy">
+                <div class="media-overlay"><span><i class="bi bi-bag-heart"></i> Beauty E-commerce</span></div>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>FULL STACK</span><span>2022–2023</span></div>
+                <h3>Beauty Web</h3>
+                <p>Full-stack beauty website built with PHP, MySQL, HTML, CSS, Bootstrap and JavaScript.</p>
+                <div class="tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span><span>JavaScript</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 project-item" data-category="web" data-aos="fade-up" data-aos-delay="180">
+            <article class="project-card h-100">
+              <div class="project-media">
+                <img src="images/travel.jpg" alt="Voyage travel website screenshot" loading="lazy">
+                <div class="media-overlay"><span><i class="bi bi-airplane"></i> Travel Website</span></div>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>FRONT-END</span><span>2022–2023</span></div>
+                <h3>Voyage</h3>
+                <p>A static and responsive travel website created with HTML, CSS, Bootstrap and JavaScript.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-6 project-item" data-category="web" data-aos="fade-up">
+            <article class="project-card project-card-horizontal h-100">
+              <div class="project-media">
+                <img src="images/ecommerce.jpg" alt="Fisatex e-commerce project screenshot" loading="lazy">
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span>E-COMMERCE</span><span>2024</span></div>
+                <h3>Fisatex Natural Products Store</h3>
+                <p>Full-stack e-commerce project for natural cosmetic products, including product browsing and database-backed functionality.</p>
+                <div class="tags"><span>Laravel</span><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-6 project-item" data-category="web" data-aos="fade-up" data-aos-delay="100">
+            <article class="project-card project-card-horizontal h-100 internship-project">
+              <div class="project-icon-large"><i class="bi bi-people"></i></div>
+              <div class="project-body">
+                <div class="project-topline"><span>INTERNSHIP PROJECT</span><span>2024</span></div>
+                <h3>Intern Management System — OCP</h3>
+                <p>Web application for managing interns, supported by UML design, Agile workflow and full-stack implementation.</p>
+                <div class="tags"><span>Laravel</span><span>MySQL</span><span>UML</span><span>Agile</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-block">
+      <div class="container">
+        <div class="section-heading text-center mx-auto" data-aos="fade-up">
+          <div class="section-kicker">TECHNOLOGY STACK</div>
+          <h2>Skills I Work With</h2>
+          <p>I prefer showing technologies through real project experience rather than arbitrary percentage bars.</p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <div class="col-lg-6" data-aos="fade-up">
+            <div class="skill-group h-100">
+              <div class="skill-group-title"><i class="bi bi-stars"></i><div><small>CORE AREA</small><h3>AI / Machine Learning</h3></div></div>
+              <div class="skill-cloud">
+                <span><i class="bi bi-filetype-py"></i> Python</span>
+                <span>TensorFlow</span><span>PyTorch</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>MATLAB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="80">
+            <div class="skill-group h-100">
+              <div class="skill-group-title"><i class="bi bi-code-square"></i><div><small>SOFTWARE</small><h3>Full-Stack Development</h3></div></div>
+              <div class="skill-cloud">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>Laravel</span><span>React.js</span><span>Bootstrap</span><span>SQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up">
+            <div class="skill-group h-100">
+              <div class="skill-group-title"><i class="bi bi-wrench-adjustable-circle"></i><div><small>TOOLS</small><h3>Development Workflow</h3></div></div>
+              <div class="skill-cloud"><span>Git</span><span>GitHub</span><span>Nicepage</span><span>UML</span><span>Agile</span></div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="80">
+            <div class="skill-group h-100">
+              <div class="skill-group-title"><i class="bi bi-database-check"></i><div><small>DATA</small><h3>Databases & Processing</h3></div></div>
+              <div class="skill-cloud"><span>MySQL</span><span>Data Preprocessing</span><span>Model Evaluation</span><span>Training Pipelines</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section-block section-muted">
+      <div class="container">
+        <div class="section-heading" data-aos="fade-up">
+          <div class="section-kicker">EXPERIENCE</div>
+          <h2>Professional Experience</h2>
+        </div>
+
+        <div class="timeline mt-5">
+          <article class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="d-flex flex-column flex-md-row justify-content-between gap-3">
+                <div>
+                  <span class="timeline-type">Internship</span>
+                  <h3>Back-End & Front-End Developer — OCP</h3>
+                  <p class="timeline-place"><i class="bi bi-geo-alt"></i> El Jadida, Morocco</p>
+                </div>
+                <time>Feb. 2024 — Mar. 2024</time>
+              </div>
+              <ul>
+                <li>Developed an intern-management website using Laravel, MySQL, HTML, CSS and Bootstrap.</li>
+                <li>Designed UML class, use-case and sequence diagrams for the system architecture.</li>
+                <li>Applied Agile methodology and documented development steps.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-aos="fade-up" data-aos-delay="80">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="d-flex flex-column flex-md-row justify-content-between gap-3">
+                <div>
+                  <span class="timeline-type">Project</span>
+                  <h3>Full-Stack Developer — Fisatex E-commerce</h3>
+                  <p class="timeline-place"><i class="bi bi-geo-alt"></i> El Jadida, Morocco</p>
+                </div>
+                <time>Jan. 2024 — Feb. 2024</time>
+              </div>
+              <ul>
+                <li>Built an e-commerce website for natural cosmetic products using Laravel, MySQL, HTML, CSS, Bootstrap and JavaScript.</li>
+                <li>Created UI mockups with Nicepage and collaborated through GitHub.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section-block">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="section-heading" data-aos="fade-up">
+              <div class="section-kicker">EDUCATION</div>
+              <h2>Learning Path</h2>
+            </div>
+
+            <div class="education-list mt-4">
+              <article class="education-card" data-aos="fade-up">
+                <div class="education-icon"><i class="bi bi-mortarboard"></i></div>
+                <div>
+                  <span>2024 — 2026</span>
+                  <h3>Bachelor's in Artificial Intelligence Engineering</h3>
+                  <p>Guilin University of Electronic Technology · Guilin, China</p>
+                </div>
+              </article>
+              <article class="education-card" data-aos="fade-up" data-aos-delay="70">
+                <div class="education-icon"><i class="bi bi-laptop"></i></div>
+                <div>
+                  <span>2022 — 2024</span>
+                  <h3>Specialized Technician Diploma — Full-Stack Digital Development</h3>
+                  <p>Specialized Institute of Applied Technology · El Jadida, Morocco</p>
+                </div>
+              </article>
+              <article class="education-card" data-aos="fade-up" data-aos-delay="140">
+                <div class="education-icon"><i class="bi bi-journal-code"></i></div>
+                <div>
+                  <span>2020 — 2021</span>
+                  <h3>Baccalaureate in Physical Sciences</h3>
+                  <p>Mohamed Err-Afii High School · El Jadida, Morocco</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-left">
+            <div class="language-card h-100">
+              <div class="section-label"><i class="bi bi-translate"></i> Languages</div>
+              <div class="language-row"><div><strong>Arabic</strong><small>Native</small></div><span>AR</span></div>
+              <div class="language-row"><div><strong>English</strong><small>C2</small></div><span>EN</span></div>
+              <div class="language-row"><div><strong>French</strong><small>Intermediate</small></div><span>FR</span></div>
+              <div class="availability-box">
+                <i class="bi bi-briefcase"></i>
+                <div><strong>Currently open</strong><p>Internships and junior AI / software roles.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section section-block">
+      <div class="container">
+        <div class="contact-card" data-aos="zoom-in">
+          <div class="contact-glow"></div>
+          <div class="row align-items-center g-4 position-relative">
+            <div class="col-lg-8">
+              <div class="section-kicker">LET'S CONNECT</div>
+              <h2>Have an opportunity or a project in mind?</h2>
+              <p>I'm interested in AI/ML internships, junior software roles, collaborative projects and opportunities to keep learning through real-world work.</p>
+              <div class="contact-links d-flex flex-wrap gap-3 mt-4">
+                <a href="mailto:aichabarchi9@gmail.com"><i class="bi bi-envelope"></i> aichabarchi9@gmail.com</a>
+                <a href="https://www.linkedin.com/in/aicha-barchi-63a2b5252/" target="_blank" rel="noreferrer"><i class="bi bi-linkedin"></i> LinkedIn</a>
+                <a href="https://github.com/Aicha2004" target="_blank" rel="noreferrer"><i class="bi bi-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="mailto:aichabarchi9@gmail.com" class="btn btn-primary-gradient btn-lg">Contact Me <i class="bi bi-send ms-2"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <p class="mb-0">© <span id="year"></span> Aicha Barchi. All rights reserved.</p>
+      <p class="mb-0 footer-note">Designed & coded with <i class="bi bi-heart-fill"></i> by Aicha.</p>
+    </div>
+  </footer>
+
+  <a href="#home" class="scroll-top" id="scrollTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
