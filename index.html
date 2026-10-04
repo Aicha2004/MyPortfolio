@@ -9,9 +9,15 @@
 
   <script>
     try {
-      const savedTheme = localStorage.getItem('aicha-theme');
-      if (['ai', 'white', 'pink'].includes(savedTheme)) document.documentElement.dataset.theme = savedTheme;
-    } catch (_) { /* The theme also works when browser storage is unavailable. */ }
+      const language = localStorage.getItem('aicha-language') || 'en';
+      const defaults = {en: 'ai', zh: 'white', ar: 'pink', fr: 'white'};
+      const valid = Object.hasOwn(defaults, language) ? language : 'en';
+      document.documentElement.lang = valid === 'zh' ? 'zh-CN' : valid;
+      document.documentElement.dir = valid === 'ar' ? 'rtl' : 'ltr';
+      document.documentElement.dataset.language = valid;
+      const saved = localStorage.getItem('aicha-theme-' + valid);
+      document.documentElement.dataset.theme = ['ai', 'white', 'pink'].includes(saved) ? saved : defaults[valid];
+    } catch (_) {}
   </script>
   <title>Aicha Barchi | AI Engineering & Full-Stack Developer</title>
 
@@ -37,10 +43,22 @@
           <span>Aicha<span class="brand-dot">.</span></span>
         </a>
 
+        <div class="display-controls">
+        <label class="language-selector" for="languageSelect">
+          <i class="bi bi-translate" aria-hidden="true"></i>
+          <span class="visually-hidden">Language / Langue / 语言 / اللغة</span>
+          <select id="languageSelect" dir="ltr">
+            <option value="en" lang="en">English</option>
+            <option value="fr" lang="fr">Français</option>
+            <option value="zh" lang="zh-CN">中文</option>
+            <option value="ar" lang="ar">العربية</option>
+          </select>
+        </label>
         <div class="theme-switcher" role="group" aria-label="Color theme">
           <button type="button" data-theme-choice="ai" aria-pressed="true">AI</button>
           <button type="button" data-theme-choice="white" aria-pressed="false">White</button>
           <button type="button" data-theme-choice="pink" aria-pressed="false">Pink</button>
+        </div>
         </div>
         <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
           <i class="bi bi-list"></i>
@@ -64,6 +82,7 @@
     </div>
   </header>
 
+  <span id="languageStatus" class="visually-hidden" role="status" aria-live="polite"></span>
   <main>
     <section id="home" class="hero-section">
       <div class="hero-grid"></div>
@@ -491,5 +510,6 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
   <script src="script.js"></script>
+  <script src="languages.js"></script>
 </body>
 </html>

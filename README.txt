@@ -13,3 +13,5 @@ Important:
 
 Themes: use AI / White / Pink in the top bar. Your choice is remembered in this browser when storage is available.
 The facial image restoration project is listed under All and AI / ML, with the supplied Overleaf link (Overleaf access permissions still apply).
+
+French (Français) is also available beside the color controls. It defaults to White and supports all three themes with a separately remembered preference.

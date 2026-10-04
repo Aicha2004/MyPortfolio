@@ -5,10 +5,10 @@
   const setTheme = (theme) => {
     document.documentElement.dataset.theme = theme;
     themeButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.themeChoice === theme)));
-    try { localStorage.setItem('aicha-theme', theme); } catch (_) { /* Optional persistence. */ }
+    try { localStorage.setItem('aicha-theme-' + (document.documentElement.dataset.language || 'en'), theme); } catch (_) { /* Optional persistence. */ }
   };
   themeButtons.forEach(button => button.addEventListener('click', () => setTheme(button.dataset.themeChoice)));
-  setTheme(document.documentElement.dataset.theme || 'ai');
+
 
   const topbar = document.getElementById('topbar');
   const scrollTopBtn = document.getElementById('scrollTop');
